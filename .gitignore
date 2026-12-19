@@ -1,0 +1,53 @@
+# 功能说明：仓库级忽略规则，覆盖依赖、构建产物、覆盖率、缓存、临时文件、日志、环境变量、锁文件与本地编辑器设置。
+# 阅读顺序：依赖 -> 构建产物 -> 测试与覆盖率 -> 缓存 -> 临时文件 -> 日志 -> 环境变量 -> 锁文件 -> 系统与编辑器 -> 本地设置。
+
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+/build/
+/dist/
+/release/
+/out/
+
+# 测试与覆盖率
+coverage/
+
+# 缓存与增量产物
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# 临时文件
+_temp/
+tmp/
+*.tmp
+*.temp
+
+# 日志
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# 只保留 pnpm 锁文件
+package-lock.json
+yarn.lock
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.history/
+
+# Claude Code 本地设置
+.claude/settings.local.json
+.agents/
