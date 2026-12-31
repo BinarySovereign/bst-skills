@@ -1,0 +1,10 @@
+{
+  "name": "translation-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "业务专业翻译脚本依赖",
+  "dependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
